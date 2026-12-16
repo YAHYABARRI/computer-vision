@@ -1,0 +1,15 @@
+{
+  "video": "FrontVehcilesTraffic720p.mp4",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "points": [
+    [
+      537,
+      102
+    ],
+    [
+      181,
+      668
+    ]
+  ]
+}

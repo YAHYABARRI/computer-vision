@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-web/
+.runtime-web/
+
+# Local datasets, model downloads, and generated results
+/data/Images/
+/data/Videos/
+/data/traffic_lights/
+/data/.traffic_lights.lock
+/models/plates/
+/outputs/*
+!/outputs/detection.jpg

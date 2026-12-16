@@ -1,0 +1,20 @@
+[project]
+name = "computer-vision2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.168.1",
+    "filelock>=4.2.10",
+    "imageio-ffmpeg>=0.8.2",
+    "kagglehub>=1.0.3",
+    "lap>=0.5.12",
+    "numpy>=2.4.6",
+    "opencv-python>=5.0.0.93",
+    "pillow>=10.1",
+    "python-multipart>=0.0.34",
+    "pyyaml>=6.0",
+    "ultralytics>=8.4.213",
+    "uvicorn>=0.57.0",
+]

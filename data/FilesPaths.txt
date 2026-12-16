@@ -1,0 +1,52 @@
+Files are provided as follow
+Root
+--Video
+----TwoWayTraffic1080p
+----TwoWayTraffic720p
+----FrontVehcilesTraffic1080p
+----FrontVehcilesTraffic720p
+----BackVehcilesTraffic1080p
+----BackVehcilesTraffic720p
+--Images
+----TwoWayTraffic1080p
+------TwoWayTraffic1080p_00001.jpg
+------TwoWayTraffic1080p_00002.jpg
+------TwoWayTraffic1080p_00003.jpg
+	.
+	.
+	.
+----TwoWayTraffic720p
+------TwoWayTraffic720p_00001.jpg
+------TwoWayTraffic720p_00002.jpg
+------TwoWayTraffic720p_00003.jpg
+	.
+	.
+	.
+----FrontVehcilesTraffic1080p
+------FrontVehciles1080p_00001.jpg
+------FrontVehciles1080p_00002.jpg
+------FrontVehciles1080p_00003.jpg
+	.
+	.
+	.
+----FrontVehcilesTraffic720p
+------FrontVehcilesTraffic720p_00001.jpg
+------FrontVehcilesTraffic720p_00002.jpg
+------FrontVehcilesTraffic720p_00003.jpg
+	.
+	.
+	.
+----BackVehcilesTraffic1080p
+------BackVehcilesTraffic1080p_00001.jpg
+------BackVehcilesTraffic1080p_00002.jpg
+------BackVehcilesTraffic1080p_00003.jpg
+	.	
+	.
+	.
+----BackVehcilesTraffic720p
+------BackVehcilesTraffic720p_00001.jpg
+------BackVehcilesTraffic720p_00002.jpg
+------BackVehcilesTraffic720p_00003.jpg	
+	.	
+	.
+	.
